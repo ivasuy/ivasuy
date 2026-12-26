@@ -1,9 +1,9 @@
 # PR Audit
 
-Generated: `2026-12-25T10:35:04.445Z`  
+Generated: `2026-12-26T10:00:26.666Z`  
 Author: `ivasuy`  
-Merged PRs since: `2024-12-25`  
-Open PRs: `updated >= 2026-09-26`
+Merged PRs since: `2024-12-26`  
+Open PRs: `updated >= 2026-09-27`
 
 ## Summary
 
